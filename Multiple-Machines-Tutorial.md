@@ -9,4 +9,5 @@
 
 # Connecting to the Access Point from a different network.
 - You must make your router forward port 8887 to the Access Point machine.
+- ***IP ADDRESSES ARE NOT ALWAYS THE SAME FOREVER***
 - Then everything should work the same as before.
